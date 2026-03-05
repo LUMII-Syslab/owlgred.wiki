@@ -9,4 +9,6 @@ The UML class diagrams are enriched with new extension notations, e.g.:
 - boxes with connectors for n-ary disjoint, equivalent, etc. axioms;
 - connectors (lines) for visualizing object property restrictions some, only, exactly, as well as cardinality restrictions.
 
-Mini University demo project
+OWLGrEd Playground: [text](url).
+
+[Mini University demo project](https://github.com/LUMII-Syslab/owlgred/wiki/Mini-University-demo-project)
