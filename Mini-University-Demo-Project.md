@@ -102,4 +102,110 @@ Contextual metadata attached to a property axiom or property assertion, such as 
 * the qualifier-to-property link is represented via an AnnotationAssertion that connects the qualifier annotation property to the qualified property,
 * additional nested annotations can further describe the qualifier (for example expected value type via rdfs:range or multiplicity constraints),
 * once defined, the same qualifier annotation properties can be reused to annotate instance-level assertions.
-<img alt="Screenshot 2026-03-02 085842" src="https://github.com/user-attachments/assets/fe0fb20d-d2de-4e28-9716-6c74719dbcb8" />
+
+### Object Property qualifiers
+<img alt="Screenshot 2026-03-05 152616" src="https://github.com/user-attachments/assets/6a2b9b7b-dcb4-46d8-a2bf-5506e11b3a7f" />
+
+**OWL functional syntax**
+```
+Declaration(AnnotationProperty(:datePaid))
+Declaration(AnnotationProperty(:tutor))
+Declaration(AnnotationProperty(:dateCompleted))
+Declaration(AnnotationProperty(:mark))
+
+AnnotationAssertion(
+    Annotation(rdfs:range xsd:dateTime)
+    ex:qualifier :takes :datePaid)
+
+AnnotationAssertion(
+    Annotation(rdfs:range :Teacher)
+    ex:qualifier :takes :tutor)
+
+AnnotationAssertion(
+    Annotation(rdfs:range xsd:dateTime)
+    ex:qualifier :completed :dateCompleted)
+
+AnnotationAssertion(
+    Annotation(rdfs:range xsd:integer)
+    ex:qualifier :completed :mark)
+```
+**OWL turtle syntax**
+```
+:datePaid rdf:type owl:AnnotationProperty .
+:tutor rdf:type owl:AnnotationProperty .
+:dateCompleted rdf:type owl:AnnotationProperty .
+:mark rdf:type owl:AnnotationProperty .
+
+[
+  rdf:type owl:Axiom ;
+  owl:annotatedSource :takes ;
+  owl:annotatedProperty ex:qualifier ;
+  owl:annotatedTarget :datePaid ;
+  rdfs:range xsd:dateTime
+] .
+
+[
+  rdf:type owl:Axiom ;
+  owl:annotatedSource :takes ;
+  owl:annotatedProperty ex:qualifier ;
+  owl:annotatedTarget :tutor ;
+  rdfs:range :Teacher
+] .
+
+[
+  rdf:type owl:Axiom ;
+  owl:annotatedSource :completed ;
+  owl:annotatedProperty ex:qualifier ;
+  owl:annotatedTarget :dateCompleted ;
+  rdfs:range xsd:dateTime
+] .
+
+[
+  rdf:type owl:Axiom ;
+  owl:annotatedSource :completed ;
+  owl:annotatedProperty ex:qualifier ;
+  owl:annotatedTarget :mark ;
+  rdfs:range xsd:integer
+] .
+```
+
+### Data Property qualifiers
+<img alt="Screenshot 2026-03-05 152628" src="https://github.com/user-attachments/assets/af8dd5a6-9285-4608-8d7b-e747f1d94537" />
+
+**OWL functional syntax**
+```
+Declaration(AnnotationProperty(:dateFrom))
+Declaration(AnnotationProperty(:dateTo))
+
+AnnotationAssertion(
+    Annotation(rdfs:range xsd:dateTime)
+    ex:qualifier :salary :dateFrom)
+
+AnnotationAssertion(
+    Annotation(rdfs:range xsd:dateTime)
+    Annotation(owl:maxCardinality "1"^^xsd:nonNegativeInteger)
+    ex:qualifier :salary :dateTo)
+
+```
+**OWL turtle syntax**
+```
+:dateFrom rdf:type owl:AnnotationProperty .
+:dateTo   rdf:type owl:AnnotationProperty .
+
+[
+  rdf:type owl:Axiom ;
+  owl:annotatedSource :salary ;
+  owl:annotatedProperty ex:qualifier ;
+  owl:annotatedTarget :dateFrom ;
+  rdfs:range xsd:dateTime
+] .
+
+[
+  rdf:type owl:Axiom ;
+  owl:annotatedSource :salary ;
+  owl:annotatedProperty ex:qualifier ;
+  owl:annotatedTarget :dateTo ;
+  rdfs:range xsd:dateTime ;
+  owl:maxCardinality "1"^^xsd:nonNegativeInteger
+] .
+```
