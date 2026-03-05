@@ -15,226 +15,85 @@ The Mini University ontology is represented using a UML-inspired graphical notat
 
 : a owl:Ontology .
 
-:AcademicProgram
-    a owl:Class ;
-    rdfs:subClassOf [
-        a owl:Restriction ;
-        owl:onProperty :programName ;
-        owl:onDataRange xsd:string ;
-        owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger
-    ] .
+:AcademicProgram a owl:Class ;
+  rdfs:subClassOf [ a owl:Restriction ; owl:onProperty :programName ; owl:onDataRange xsd:string ;
+                    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ] .
 
-:acadTitle
-    a owl:DatatypeProperty ;
-    rdfs:domain :FacultyLevel ;
-    rdfs:range xsd:string .
+:acadTitle a owl:DatatypeProperty ; rdfs:domain :FacultyLevel ; rdfs:range xsd:string .
 
-:Alice
-    a :Student, owl:NamedIndividual ;
-    :takes :ComputerScience .
+:Alice a :Student, owl:NamedIndividual ; :takes :ComputerScience .
 
-:Assistant
-    a owl:Class ;
-    rdfs:subClassOf :Teacher ;
-    owl:disjointWith :Professor ;
-    owl:equivalentClass [
-        a owl:Class ;
-        owl:intersectionOf (
-            :Teacher
-            [
-                a owl:Restriction ;
-                owl:onProperty :facultyLevel ;
-                owl:hasValue :Level_Assistant
-            ]
-        )
-    ] .
+:Assistant a owl:Class ; rdfs:subClassOf :Teacher ; owl:disjointWith :Professor ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Teacher
+    [ a owl:Restriction ; owl:onProperty :facultyLevel ; owl:hasValue :Level_Assistant ] ) ] .
 
-:completed
-    a owl:ObjectProperty ;
-    rdfs:comment "Completed courses are finished taken courses" ;
-    rdfs:domain :Student ;
-    rdfs:range :Course ;
-    rdfs:subPropertyOf :takes .
+:completed a owl:ObjectProperty ; rdfs:comment "Completed courses are finished taken courses" ;
+  rdfs:domain :Student ; rdfs:range :Course ; rdfs:subPropertyOf :takes .
 
-:ComputerScience
-    a :MandatoryCourse, owl:NamedIndividual .
+:ComputerScience a :MandatoryCourse, owl:NamedIndividual .
 
-:Course
-    a owl:Class ;
-    owl:equivalentClass [
-        owl:unionOf ( :MandatoryCourse :OptionalCourse )
-    ] .
+:Course a owl:Class ; owl:equivalentClass [ owl:unionOf ( :MandatoryCourse :OptionalCourse ) ] .
 
-:courseCode
-    a owl:DatatypeProperty ;
-    rdfs:domain :Course ;
-    rdfs:range xsd:string .
+:courseCode a owl:DatatypeProperty ; rdfs:domain :Course ; rdfs:range xsd:string .
+:courseName a owl:DatatypeProperty ; rdfs:domain :Course ; rdfs:range xsd:string .
+:courseCredit a owl:DatatypeProperty ; rdfs:domain :Course ;
+  rdfs:range [ a rdfs:Datatype ; owl:onDatatype xsd:integer ;
+               owl:withRestrictions ( [ xsd:minExclusive 0 ] ) ] .
 
-:courseCredit
-    a owl:DatatypeProperty ;
-    rdfs:domain :Course ;
-    rdfs:range [
-        a rdfs:Datatype ;
-        owl:onDatatype xsd:integer ;
-        owl:withRestrictions ( [ xsd:minExclusive 0 ] )
-    ] .
+:enrolled a owl:ObjectProperty ; rdfs:domain :Student ; rdfs:range :AcademicProgram .
+:includes a owl:ObjectProperty ; rdfs:domain :AcademicProgram ; rdfs:range :Course .
 
-:courseName
-    a owl:DatatypeProperty ;
-    rdfs:domain :Course ;
-    rdfs:range xsd:string .
+:facultyLevel a owl:ObjectProperty ; rdfs:domain :Teacher ; rdfs:range :FacultyLevel .
+:FacultyLevel a owl:Class .
 
-:enrolled
-    a owl:ObjectProperty ;
-    rdfs:domain :Student ;
-    rdfs:range :AcademicProgram .
+:isTaughtBy a owl:ObjectProperty ; rdfs:domain :Course ; rdfs:range :Teacher ; owl:inverseOf :teaches .
 
-:facultyLevel
-    a owl:ObjectProperty ;
-    rdfs:domain :Teacher ;
-    rdfs:range :FacultyLevel .
+:MandatoryCourse a owl:Class ; rdfs:comment "Mandatory courses are taught by only professors" ;
+  rdfs:subClassOf :Course,
+    [ a owl:Restriction ; owl:onProperty :isTaughtBy ; owl:allValuesFrom :Professor ] ;
+  owl:disjointWith :OptionalCourse .
 
-:FacultyLevel
-    a owl:Class .
+:OptionalCourse a owl:Class ; rdfs:subClassOf :Course .
 
-:includes
-    a owl:ObjectProperty ;
-    rdfs:domain :AcademicProgram ;
-    rdfs:range :Course .
+:nationality a owl:ObjectProperty ; rdfs:domain foaf:Person ; rdfs:range :Nationality .
+:Nationality a owl:Class .
+:nCode  a owl:DatatypeProperty ; rdfs:domain :Nationality ; rdfs:range xsd:string .
+:nValue a owl:DatatypeProperty ; rdfs:domain :Nationality ; rdfs:range xsd:string .
 
-:isTaughtBy
-    a owl:ObjectProperty ;
-    rdfs:domain :Course ;
-    rdfs:range :Teacher ;
-    owl:inverseOf :teaches .
+:personID   a owl:DatatypeProperty ; rdfs:domain foaf:Person ; rdfs:range xsd:string .
+:personName a owl:DatatypeProperty ; rdfs:domain foaf:Person ; rdfs:range xsd:string .
 
-:MandatoryCourse
-    a owl:Class ;
-    rdfs:comment "Mandatory courses are taught by only professors" ;
-    rdfs:subClassOf
-        :Course ,
-        [
-            a owl:Restriction ;
-            owl:onProperty :isTaughtBy ;
-            owl:allValuesFrom :Professor
-        ] ;
-    owl:disjointWith :OptionalCourse .
+:Professor a owl:Class ; rdfs:subClassOf :Teacher ;
+  owl:equivalentClass [ a owl:Class ; owl:intersectionOf ( :Teacher
+    [ a owl:Restriction ; owl:onProperty :facultyLevel ; owl:hasValue :Level_Professor ] ) ] .
 
-:nationality
-    a owl:ObjectProperty ;
-    rdfs:domain foaf:Person ;
-    rdfs:range :Nationality .
+:programName a owl:DatatypeProperty ; rdfs:domain :AcademicProgram ; rdfs:range xsd:string .
+:salary a owl:DatatypeProperty ; rdfs:domain :Teacher ; rdfs:range xsd:decimal .
 
-:Nationality
-    a owl:Class .
+:Student a owl:Class ;
+  rdfs:subClassOf foaf:Person,
+    [ a owl:Restriction ; owl:onProperty :enrolled ; owl:onClass :AcademicProgram ;
+      owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+    [ a owl:Restriction ; owl:onProperty :takes ; owl:someValuesFrom :Course ] .
 
-:nCode
-    a owl:DatatypeProperty ;
-    rdfs:domain :Nationality ;
-    rdfs:range xsd:string .
+:studentName a owl:DatatypeProperty ; rdfs:domain :Student ; rdfs:range xsd:string ;
+  rdfs:subPropertyOf :personName .
+:studentNumber a owl:DatatypeProperty ; rdfs:domain :Student ; rdfs:range xsd:string .
 
-:nValue
-    a owl:DatatypeProperty ;
-    rdfs:domain :Nationality ;
-    rdfs:range xsd:string .
+:takes a owl:ObjectProperty ; rdfs:domain :Student ; rdfs:range :Course ;
+  owl:propertyDisjointWith :teaches .
 
-:OptionalCourse
-    a owl:Class ;
-    rdfs:subClassOf :Course .
+:Teacher a owl:Class ; rdfs:subClassOf foaf:Person .
+:teacherName a owl:DatatypeProperty ; rdfs:domain :Teacher ; rdfs:range xsd:string ;
+  rdfs:subPropertyOf :personName .
 
-:personID
-    a owl:DatatypeProperty ;
-    rdfs:domain foaf:Person ;
-    rdfs:range xsd:string .
+:teaches a owl:ObjectProperty ; rdfs:domain :Teacher ; rdfs:range :Course ;
+  owl:propertyDisjointWith :takes .
 
-:personName
-    a owl:DatatypeProperty ;
-    rdfs:domain foaf:Person ;
-    rdfs:range xsd:string .
-
-:Professor
-    a owl:Class ;
-    rdfs:subClassOf :Teacher ;
-    owl:equivalentClass [
-        a owl:Class ;
-        owl:intersectionOf (
-            :Teacher
-            [
-                a owl:Restriction ;
-                owl:onProperty :facultyLevel ;
-                owl:hasValue :Level_Professor
-            ]
-        )
-    ] .
-
-:programName
-    a owl:DatatypeProperty ;
-    rdfs:domain :AcademicProgram ;
-    rdfs:range xsd:string .
-
-:salary
-    a owl:DatatypeProperty ;
-    rdfs:domain :Teacher ;
-    rdfs:range xsd:decimal .
-
-:Student
-    a owl:Class ;
-    rdfs:subClassOf
-        foaf:Person ,
-        [
-            a owl:Restriction ;
-            owl:onProperty :enrolled ;
-            owl:onClass :AcademicProgram ;
-            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger
-        ] ,
-        [
-            a owl:Restriction ;
-            owl:onProperty :takes ;
-            owl:someValuesFrom :Course
-        ] .
-
-:studentName
-    a owl:DatatypeProperty ;
-    rdfs:domain :Student ;
-    rdfs:range xsd:string ;
-    rdfs:subPropertyOf :personName .
-
-:studentNumber
-    a owl:DatatypeProperty ;
-    rdfs:domain :Student ;
-    rdfs:range xsd:string .
-
-:takes
-    a owl:ObjectProperty ;
-    rdfs:domain :Student ;
-    rdfs:range :Course ;
-    owl:propertyDisjointWith :teaches .
-
-:Teacher
-    a owl:Class ;
-    rdfs:subClassOf foaf:Person .
-
-:teacherName
-    a owl:DatatypeProperty ;
-    rdfs:domain :Teacher ;
-    rdfs:range xsd:string ;
-    rdfs:subPropertyOf :personName .
-
-:teaches
-    a owl:ObjectProperty ;
-    rdfs:domain :Teacher ;
-    rdfs:range :Course ;
-    owl:propertyDisjointWith :takes .
-
-foaf:Person
-    a owl:Class ;
-    rdfs:subClassOf [
-        a owl:Restriction ;
-        owl:onProperty :nationality ;
-        owl:onClass :Nationality ;
-        owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger
-    ] ;
-    owl:hasKey ( :personID ) .
+foaf:Person a owl:Class ;
+  rdfs:subClassOf [ a owl:Restriction ; owl:onProperty :nationality ; owl:onClass :Nationality ;
+                    owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ] ;
+  owl:hasKey ( :personID ) .
 ```
 
 ## Graphical example of property qualifiers
