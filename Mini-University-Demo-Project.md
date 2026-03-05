@@ -4,6 +4,25 @@ This repository contains the Mini University demo ontology used to illustrate th
 The Mini University ontology is represented using a UML-inspired graphical notation for OWL 2.
 <img alt="Screenshot 2026-03-02 084836" src="https://github.com/user-attachments/assets/9f677281-94dc-42ec-8840-5dd348cd4db4" />
 
+## Mini University OWLGrEd Project
+
+The **Mini University demo project** for the OWLGrEd editor is available for download.  
+The project contains the graphical OWL ontology used in the demo.
+
+**Project file:**  
+*(link to be added)*
+
+### How to Open the Project in OWLGrEd
+
+To load the project into the OWLGrEd editor:
+
+1. Create a **new OWLGrEd project**.
+2. In the **upper project toolbar**, click the **Upload Project** button.
+3. Select the downloaded **project JSON file**.
+
+After uploading, the **Mini University ontology diagram** will appear in the editor and can be explored or modified.
+
+
 ## OWL export in Turtle
 
 ```
