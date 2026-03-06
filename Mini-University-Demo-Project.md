@@ -10,7 +10,7 @@ The **Mini University demo project** for the OWLGrEd editor is available for dow
 The project contains the graphical OWL ontology used in the demo.
 
 **Project file:**  
-*(link to be added)*
+[MiniUniversityProject.json](https://github.com/LUMII-Syslab/owlgred/blob/development/doc/Mini_University_Demo_Project/MiniUniversityProject.json)
 
 ### How to Open the Project in OWLGrEd
 
