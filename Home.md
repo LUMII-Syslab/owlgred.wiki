@@ -9,6 +9,10 @@ The UML class diagrams are enriched with new extension notations, e.g.:
 - boxes with connectors for n-ary disjoint, equivalent, etc. axioms;
 - connectors (lines) for visualizing object property restrictions some, only, exactly, as well as cardinality restrictions.
 
-OWLGrEd Playground: [text](url).
+For a detailed description of the notation, see the  [OWLGrEd Notation](https://owlgred.lumii.lv/notation).
+
+See the [OWLGrEd home page](https://owlgred.lumii.lv/) for information about the OWLGrEd tool family, including notation, research and experience, and success stories.
+
+OWLGrEd Playground: [to be provided](url).
 
 [Mini University demo project](https://github.com/LUMII-Syslab/owlgred/wiki/Mini-University-demo-project)
