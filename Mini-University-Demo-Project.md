@@ -1,7 +1,7 @@
 This repository contains the Mini University demo ontology used to illustrate the updated web-based OWLGrEd visual notation and tooling for OWL 2 ontology management.
 
 ## Graphical OWL ontology (Mini University)
-The Mini University ontology is represented using a UML-inspired graphical notation for OWL 2.
+The **Mini University ontology** represents a simplified academic domain that models students, teachers, courses, and study programs. It demonstrates how OWL ontologies can be modeled graphically using the OWLGrEd notation, where classes, properties, and constraints are visualized in a UML-like diagram.
 <img alt="Screenshot 2026-03-02 084836" src="https://github.com/user-attachments/assets/9f677281-94dc-42ec-8840-5dd348cd4db4" />
 
 ## Mini University OWLGrEd Project
