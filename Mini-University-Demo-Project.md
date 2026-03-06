@@ -123,7 +123,7 @@ Contextual metadata attached to a property axiom or property assertion, such as 
 * once defined, the same qualifier annotation properties can be reused to annotate instance-level assertions.
 
 ### Object Property qualifiers
-<img alt="Screenshot 2026-03-05 152616" src="https://github.com/user-attachments/assets/6a2b9b7b-dcb4-46d8-a2bf-5506e11b3a7f" />
+<img width="50%" alt="Screenshot 2026-03-05 152616" src="https://github.com/user-attachments/assets/6a2b9b7b-dcb4-46d8-a2bf-5506e11b3a7f" />
 
 **OWL functional syntax**
 ```
@@ -189,7 +189,7 @@ AnnotationAssertion(
 ```
 
 ### Data Property qualifiers
-<img alt="Screenshot 2026-03-05 152628" src="https://github.com/user-attachments/assets/af8dd5a6-9285-4608-8d7b-e747f1d94537" />
+<img width="30%" alt="Screenshot 2026-03-05 152628" src="https://github.com/user-attachments/assets/af8dd5a6-9285-4608-8d7b-e747f1d94537" />
 
 **OWL functional syntax**
 ```
