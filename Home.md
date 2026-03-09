@@ -13,6 +13,10 @@ For a detailed description of the notation, see the  [OWLGrEd Notation](https://
 
 See the [OWLGrEd home page](https://owlgred.lumii.lv/) for information about the OWLGrEd tool family, including notation, research and experience, and success stories.
 
-OWLGrEd Playground: [to be provided](url).
+**OWLGrEd Playground:** [owlgred.semtech.lv](https://owlgred.semtech.lv/).
 
 [Mini University demo project](https://github.com/LUMII-Syslab/owlgred/wiki/Mini-University-demo-project)
+
+## Using OWLGrEd
+* [Getting Started]()
+* [Creating a New Project]()
