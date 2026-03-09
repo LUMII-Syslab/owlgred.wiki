@@ -73,3 +73,11 @@ In OWLGrEd notation, individuals are represented by purple nodes.
 ## Data Property Assertion node notation
 
 <img width="50%" alt="dataPropertyAssertion2" src="https://github.com/user-attachments/assets/c5e5abce-3b38-4b2b-acca-9930a5db21aa" />
+
+# Datatypes
+
+<img width="50%" alt="dataType" src="https://github.com/user-attachments/assets/866f9529-3727-4441-b073-3586ad180e2a" />
+
+# Property Restrictions
+
+<img width="50%" alt="propertyRestriction" src="https://github.com/user-attachments/assets/d459d3e5-ab56-4dc0-976a-cbc32fa22691" />
