@@ -12,4 +12,4 @@ Fill in all fields to have the "Sign up" button enabled. After the sign-up, clic
 After the sign-in, you will see the "Projects" screen (this screen can also be accessed by choosing "Projects" in the left sidebar) where you can start a new Project or explore your existing Projects.
 ## Working with Projects
 In the "Projects" window you can access all projects that you have created.
-To create a new project, follow [Creating a New Project]() guide.
+To create a new project, follow [Creating a New Project](https://github.com/LUMII-Syslab/owlgred/wiki/Create-a-new-project) guide.
