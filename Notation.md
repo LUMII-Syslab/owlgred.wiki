@@ -41,3 +41,35 @@ In OWLGrEd notation, individuals are represented by purple nodes.
 
 <img width="50%" alt="InstanceOf2" src="https://github.com/user-attachments/assets/f7930ba5-4676-4b57-91de-12cfb9785dcd" />
 
+# Object Properties
+## Object Property Association notation
+
+<img width="50%" alt="objectPropterty" src="https://github.com/user-attachments/assets/427b9aae-3fbe-481d-9972-ed6d05bbebe8" />
+
+## Object Property Node notation
+
+<img width="50%" alt="objectPropterty2" src="https://github.com/user-attachments/assets/3befbd3e-2163-4172-9d86-77fdc1404be9" />
+
+## Object Property Assertion line notation
+
+<img width="50%" alt="objectPropertyAssertion" src="https://github.com/user-attachments/assets/b3283128-68bf-4eba-bda1-8371aa1c0e31" />
+
+## Object Property Assertion node notation
+
+<img width="50%" alt="objectPropertyAssertion2" src="https://github.com/user-attachments/assets/5eb6146a-a134-4dab-a158-bd966fbad3a2" />
+
+# Data Properties
+## Data Properties text notation
+
+<img w width="50%" alt="dataProperty" src="https://github.com/user-attachments/assets/12090e73-e633-48d2-87f3-3334003177b9" />
+
+## Data Property node notation
+
+<img width="50%" alt="dataProperty2" src="https://github.com/user-attachments/assets/47f07dfc-d402-4364-a453-ccc06b802a11" />
+
+## Data Property Assertion text notation
+<img  width="50%" alt="dataPropertyAssertion" src="https://github.com/user-attachments/assets/04c25b92-993d-425a-9e9e-774262820611" />
+
+## Data Property Assertion node notation
+
+<img width="50%" alt="dataPropertyAssertion2" src="https://github.com/user-attachments/assets/c5e5abce-3b38-4b2b-acca-9930a5db21aa" />
