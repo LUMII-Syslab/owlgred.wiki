@@ -21,3 +21,4 @@ See the [OWLGrEd home page](https://owlgred.lumii.lv/) for information about the
 * [Getting Started](https://github.com/LUMII-Syslab/owlgred/wiki/Getting-Started)
 * [Creating a New Project](https://github.com/LUMII-Syslab/owlgred/wiki/Create-a-new-project)
 * [Download and Upload Project](https://github.com/LUMII-Syslab/owlgred/wiki/Download-and-Upload-Project)
+* [Notation](https://github.com/LUMII-Syslab/owlgred/wiki/Notation)
