@@ -13,12 +13,12 @@ The project contains the graphical OWL ontology used in the demo.
 [MiniUniversityProject.json](https://github.com/LUMII-Syslab/owlgred/blob/development/doc/Mini_University_Demo_Project/MiniUniversityProject.json)
 
 ### How to Open the Project in OWLGrEd
-
 To load the project into the OWLGrEd editor:
 
-1. Create a **new OWLGrEd project**.
-2. In the **upper project toolbar**, click the **Upload Project** button.
-3. Select the downloaded **project JSON file**.
+1. Create a new user. See [Getting-Started](https://github.com/LUMII-Syslab/owlgred/wiki/Getting-Started)
+2. Create a **new OWLGrEd project**. See [Create a new project](https://github.com/LUMII-Syslab/owlgred/wiki/Create-a-new-project)
+3. In the **upper project toolbar**, click the **Upload Project** button. See [Download and Upload Project](https://github.com/LUMII-Syslab/owlgred/wiki/Download-and-Upload-Project)
+4. Select the downloaded **project JSON file**.
 
 After uploading, the **Mini University ontology diagram** will appear in the editor and can be explored or modified.
 
