@@ -18,5 +18,5 @@ See the [OWLGrEd home page](https://owlgred.lumii.lv/) for information about the
 [Mini University demo project](https://github.com/LUMII-Syslab/owlgred/wiki/Mini-University-demo-project)
 
 ## Using OWLGrEd
-* [Getting Started]()
+* [Getting Started](https://github.com/LUMII-Syslab/owlgred/wiki/Getting-Started)
 * [Creating a New Project]()
