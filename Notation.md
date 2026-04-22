@@ -54,7 +54,7 @@ In OWLGrEd notation, classes are represented by yellow nodes with the name of th
 
 # Has Key
 
-<img width="30%" height="191" alt="HasKey" src="https://github.com/user-attachments/assets/40fffda4-84ef-4d8a-b821-b97b5cc7e170" />
+<img width="30%" alt="HasKey" src="https://github.com/user-attachments/assets/40fffda4-84ef-4d8a-b821-b97b5cc7e170" />
 
 # Individuals
 In OWLGrEd notation, individuals are represented by purple nodes.
