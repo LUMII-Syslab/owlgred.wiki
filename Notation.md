@@ -10,6 +10,8 @@ On the "Diagrams" screen, click the "New Diagram" button and the "New Diagram" f
 ### Existing Diagram
 Select the ontology seed diagram from the list.
 
+**Select an element from the left toolbar and edit its details in the right properties panel.**
+
 # Namespaces declaration
 <img width="100%" alt="Namespaces" src="https://github.com/user-attachments/assets/b83495f4-987a-4c17-927f-29e388e76efd" />
 
@@ -41,7 +43,7 @@ In OWLGrEd notation, classes are represented by yellow nodes with the name of th
 <img width="50%" alt="equivalent2" src="https://github.com/user-attachments/assets/4c56a9f5-468b-411f-8cde-81ac52dbb39f" />
 
 ## Equivalent Classes - Text Notation
-<img width="30%" alt="equivalent3" src="https://github.com/user-attachments/assets/e695deaa-c17d-408f-9b2a-17c008845e62" />
+<img width="60%" alt="equivalent3" src="https://github.com/user-attachments/assets/e695deaa-c17d-408f-9b2a-17c008845e62" />
 
 # Disjoint Classes
 ## Disjoint Classes - Line Notation
@@ -54,7 +56,7 @@ In OWLGrEd notation, classes are represented by yellow nodes with the name of th
 
 ## Disjoint Classes - Text Notation
 
-<img width="30%" alt="disjoint3" src="https://github.com/user-attachments/assets/50f325d1-b4f8-4906-ad4d-f8ed163b4d97" />
+<img width="60%" alt="disjoint3" src="https://github.com/user-attachments/assets/50f325d1-b4f8-4906-ad4d-f8ed163b4d97" />
 
 # Has Key
 
