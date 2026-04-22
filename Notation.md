@@ -12,7 +12,7 @@ Select the ontology seed diagram from the list.
 
 # Classes
 In OWLGrEd notation, classes are represented by yellow nodes with the name of the class at the top.
-<img width="50%" height="117" alt="class" src="https://github.com/user-attachments/assets/2bb8dc24-a19a-4063-9f1e-90856fe260da" />
+<img width="50%" alt="class" src="https://github.com/user-attachments/assets/2bb8dc24-a19a-4063-9f1e-90856fe260da" />
 
 # Class Hierarchies
 ## Subclass Of – generalization notation
@@ -44,7 +44,7 @@ In OWLGrEd notation, individuals are represented by purple nodes.
 # Object Properties
 ## Object Property Association notation
 
-<img width="50%" alt="objectPropterty" src="https://github.com/user-attachments/assets/427b9aae-3fbe-481d-9972-ed6d05bbebe8" />
+<img width="50%" alt="Association" src="https://github.com/user-attachments/assets/c7284c1e-0b10-4b8e-b9f9-2bfc0f5b8cf3" />
 
 ## Object Property Node notation
 
@@ -56,7 +56,8 @@ In OWLGrEd notation, individuals are represented by purple nodes.
 
 ## Object Property Assertion node notation
 
-<img width="50%" alt="objectPropertyAssertion2" src="https://github.com/user-attachments/assets/5eb6146a-a134-4dab-a158-bd966fbad3a2" />
+<img width="50%" alt="AssociationNode" src="https://github.com/user-attachments/assets/f4cf70b5-bc94-4f57-9d4c-c884d7e92b06" />
+
 
 # Data Properties
 ## Data Properties text notation
