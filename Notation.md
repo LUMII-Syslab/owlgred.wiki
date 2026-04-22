@@ -10,6 +10,10 @@ On the "Diagrams" screen, click the "New Diagram" button and the "New Diagram" f
 ### Existing Diagram
 Select the ontology seed diagram from the list.
 
+# Namespaces declaration
+<img width="100%" alt="Namespaces" src="https://github.com/user-attachments/assets/b83495f4-987a-4c17-927f-29e388e76efd" />
+
+
 # Classes
 In OWLGrEd notation, classes are represented by yellow nodes with the name of the class at the top.
 <img width="50%" alt="class" src="https://github.com/user-attachments/assets/2bb8dc24-a19a-4063-9f1e-90856fe260da" />
