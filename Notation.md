@@ -65,19 +65,21 @@ In OWLGrEd notation, individuals are represented by purple nodes.
 
 ## Data Property node notation
 
-<img width="50%" alt="dataProperty2" src="https://github.com/user-attachments/assets/47f07dfc-d402-4364-a453-ccc06b802a11" />
+<img width="50%" alt="dataPropertyNode" src="https://github.com/user-attachments/assets/391ccb4c-4aea-46a4-9206-55fd6b75a523" />
+
 
 ## Data Property Assertion text notation
 <img  width="50%" alt="dataPropertyAssertion" src="https://github.com/user-attachments/assets/04c25b92-993d-425a-9e9e-774262820611" />
 
 ## Data Property Assertion node notation
 
-<img width="50%" alt="dataPropertyAssertion2" src="https://github.com/user-attachments/assets/c5e5abce-3b38-4b2b-acca-9930a5db21aa" />
+<img width="50%" alt="dataPropertyAssertionNode" src="https://github.com/user-attachments/assets/4b79ee6c-9bb2-4300-b81c-d37c56a0c64e" />
+
 
 # Datatypes
 
-<img width="50%" alt="dataType" src="https://github.com/user-attachments/assets/866f9529-3727-4441-b073-3586ad180e2a" />
+<img width="50%" alt="dataType" src="https://github.com/user-attachments/assets/0073b6e3-be57-4bc2-ac7a-794c8422af5d" />
 
 # Property Restrictions
 
-<img width="50%" alt="propertyRestriction" src="https://github.com/user-attachments/assets/d459d3e5-ab56-4dc0-976a-cbc32fa22691" />
+<img width="486" height="307" alt="restriction" src="https://github.com/user-attachments/assets/0b3e2008-8b63-4efe-9596-a6991e7015c8" />
