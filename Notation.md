@@ -12,34 +12,34 @@ Select the ontology seed diagram from the list.
 
 # Classes
 In OWLGrEd notation, classes are represented by yellow nodes with the name of the class at the top.
-<img width="50%" alt="Class" src="https://github.com/user-attachments/assets/5e6bb7d2-4b59-4bed-80a9-008326d0eb11" />
+<img width="50%" height="117" alt="class" src="https://github.com/user-attachments/assets/2bb8dc24-a19a-4063-9f1e-90856fe260da" />
 
 # Class Hierarchies
 ## Subclass Of – generalization notation
 
-<img alt="generalization" src="https://github.com/user-attachments/assets/f3020a8e-34ea-4e88-8874-00acaa15689a" />
+<img width="50%" alt="generalization" src="https://github.com/user-attachments/assets/f42f2ca1-c946-44d6-a3fb-134b112246ee" />
 
 ## Subclass Of – horizontal fork notation
 
-<img width="50%" alt="subClass2" src="https://github.com/user-attachments/assets/f9f91703-7a9e-4817-ad3f-0b60fde5c066" />
+<img width="50%" alt="generalizationFork" src="https://github.com/user-attachments/assets/dcf300c0-dbb5-4ab3-87e3-71a16d1bae57" />
 
 ## Subclass Of – text notation
 
-<img width="50%" alt="subClass3" src="https://github.com/user-attachments/assets/a86e717e-e6ef-4a22-857e-4b57c88ddaab" />
+<img width="40%" alt="supersclasses" src="https://github.com/user-attachments/assets/25b18d14-2dd4-49a0-87fa-2d212e14bfa9" />
 
 # Individuals
 In OWLGrEd notation, individuals are represented by purple nodes.
 
-<img width="50%" alt="individual" src="https://github.com/user-attachments/assets/f18869a1-9613-4f66-bf11-36e05b68ba4a" />
+<img width="50%" alt="Instance" src="https://github.com/user-attachments/assets/487cc7d2-ab59-4bd0-96c9-06a5eea47b4c" />
 
 ## Instance Of
 ### Instance Of – line notation
 
-<img width="50%" alt="InstanceOf1" src="https://github.com/user-attachments/assets/6306ab46-dcef-45da-bc0a-c80ad9eebbb4" />
+<img width="50%" alt="InstanceOf" src="https://github.com/user-attachments/assets/fce37190-39d3-4952-9705-92e3e0a33bdb" />
 
 ### Instance Of – text notation
 
-<img width="50%" alt="InstanceOf2" src="https://github.com/user-attachments/assets/f7930ba5-4676-4b57-91de-12cfb9785dcd" />
+<img width="30%" alt="InstanceOf2" src="https://github.com/user-attachments/assets/be5c48ad-1a21-4154-bbd3-93ad962e25ea" />
 
 # Object Properties
 ## Object Property Association notation
