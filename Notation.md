@@ -52,6 +52,10 @@ In OWLGrEd notation, classes are represented by yellow nodes with the name of th
 
 <img width="30%" alt="disjoint3" src="https://github.com/user-attachments/assets/50f325d1-b4f8-4906-ad4d-f8ed163b4d97" />
 
+# Has Key
+
+<img width="30%" height="191" alt="HasKey" src="https://github.com/user-attachments/assets/40fffda4-84ef-4d8a-b821-b97b5cc7e170" />
+
 # Individuals
 In OWLGrEd notation, individuals are represented by purple nodes.
 
@@ -107,5 +111,13 @@ In OWLGrEd notation, individuals are represented by purple nodes.
 
 # Property Restrictions
 
-<img width="486" height="307" alt="restriction" src="https://github.com/user-attachments/assets/0b3e2008-8b63-4efe-9596-a6991e7015c8" />
+<img width="50%" alt="restriction" src="https://github.com/user-attachments/assets/0b3e2008-8b63-4efe-9596-a6991e7015c8" />
+
+# Annotations
+## Annotation - node notation
+
+<img width="50%" alt="Annotation1" src="https://github.com/user-attachments/assets/5e32129a-d419-448a-9772-78eabb873580" />
+
+## Annotation - text notation
+<img width="30%" alt="annotation2" src="https://github.com/user-attachments/assets/eece9627-b8a0-4842-97de-9d27eb926415" />
 
