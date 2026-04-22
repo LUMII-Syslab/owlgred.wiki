@@ -17,7 +17,7 @@ In OWLGrEd notation, classes are represented by yellow nodes with the name of th
 # Class Hierarchies
 ## Subclass Of – generalization notation
 
-<img width="50%"  alt="subClass1" src="https://github.com/user-attachments/assets/c4aef5fa-0220-4678-966a-617862f008b2" />
+<img alt="generalization" src="https://github.com/user-attachments/assets/f3020a8e-34ea-4e88-8874-00acaa15689a" />
 
 ## Subclass Of – horizontal fork notation
 
