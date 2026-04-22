@@ -27,6 +27,31 @@ In OWLGrEd notation, classes are represented by yellow nodes with the name of th
 
 <img width="40%" alt="supersclasses" src="https://github.com/user-attachments/assets/25b18d14-2dd4-49a0-87fa-2d212e14bfa9" />
 
+# Equivalent Classes
+## Equivalent Classes - Line Notation
+
+<img width="50%" alt="equivalent1" src="https://github.com/user-attachments/assets/44908f5a-e812-49a3-be13-2f5ba9cb810f" />
+
+## Equivalent Classes - Node Notation
+
+<img width="50%" alt="equivalent2" src="https://github.com/user-attachments/assets/4c56a9f5-468b-411f-8cde-81ac52dbb39f" />
+
+## Equivalent Classes - Text Notation
+<img width="30%" alt="equivalent3" src="https://github.com/user-attachments/assets/e695deaa-c17d-408f-9b2a-17c008845e62" />
+
+# Disjoint Classes
+## Disjoint Classes - Line Notation
+
+<img width="50%" alt="disjoint1" src="https://github.com/user-attachments/assets/58502a7b-ba6c-4bc3-a607-ef68b39e79bf" />
+
+## Disjoint Classes - Node Notation
+
+<img width="50%" alt="disjoint2" src="https://github.com/user-attachments/assets/b52af61b-0bc8-4296-899e-4e0e825158ad" />
+
+## Disjoint Classes - Text Notation
+
+<img width="30%" alt="disjoint3" src="https://github.com/user-attachments/assets/50f325d1-b4f8-4906-ad4d-f8ed163b4d97" />
+
 # Individuals
 In OWLGrEd notation, individuals are represented by purple nodes.
 
@@ -46,32 +71,32 @@ In OWLGrEd notation, individuals are represented by purple nodes.
 
 <img width="50%" alt="Association" src="https://github.com/user-attachments/assets/c7284c1e-0b10-4b8e-b9f9-2bfc0f5b8cf3" />
 
-## Object Property Node notation
+## Object Property - Node notation
 
 <img width="50%" alt="AssociationNode" src="https://github.com/user-attachments/assets/f4cf70b5-bc94-4f57-9d4c-c884d7e92b06" />
 
-## Object Property Assertion line notation
+## Object Property Assertion - line notation
 
 <img width="50%" alt="objectPropertyAssertion" src="https://github.com/user-attachments/assets/ee45e8cb-eb81-46f1-884c-582d5337a7b6" />
 
-## Object Property Assertion node notation
+## Object Property Assertion - Node notation
 
 <img width="50%" alt="objectPropertyAssertionNode" src="https://github.com/user-attachments/assets/17c10bbc-cb67-4296-80cc-92986d0423f4" />
 
 # Data Properties
-## Data Properties text notation
+## Data Properties - text notation
 
 <img w width="50%" alt="dataProperty" src="https://github.com/user-attachments/assets/12090e73-e633-48d2-87f3-3334003177b9" />
 
-## Data Property node notation
+## Data Property - node notation
 
 <img width="50%" alt="dataPropertyNode" src="https://github.com/user-attachments/assets/391ccb4c-4aea-46a4-9206-55fd6b75a523" />
 
 
-## Data Property Assertion text notation
+## Data Property Assertion - text notation
 <img  width="50%" alt="dataPropertyAssertion" src="https://github.com/user-attachments/assets/04c25b92-993d-425a-9e9e-774262820611" />
 
-## Data Property Assertion node notation
+## Data Property Assertion - node notation
 
 <img width="50%" alt="dataPropertyAssertionNode" src="https://github.com/user-attachments/assets/4b79ee6c-9bb2-4300-b81c-d37c56a0c64e" />
 
@@ -83,3 +108,4 @@ In OWLGrEd notation, individuals are represented by purple nodes.
 # Property Restrictions
 
 <img width="486" height="307" alt="restriction" src="https://github.com/user-attachments/assets/0b3e2008-8b63-4efe-9596-a6991e7015c8" />
+
