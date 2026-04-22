@@ -70,6 +70,27 @@ In OWLGrEd notation, individuals are represented by purple nodes.
 
 <img width="30%" alt="InstanceOf2" src="https://github.com/user-attachments/assets/be5c48ad-1a21-4154-bbd3-93ad962e25ea" />
 
+## Same individuals
+### Same individuals - line notation
+<img width="50%" alt="sameAs1" src="https://github.com/user-attachments/assets/6997224f-006a-4e17-b4f4-101342602806" />
+
+### Same individuals - node notation
+<img width="50%" alt="sameAs2" src="https://github.com/user-attachments/assets/02efc76c-ff1e-4f7b-8f92-a398a0604849" />
+
+### Same individuals - text notation
+<img width="50%" alt="sameAs3" src="https://github.com/user-attachments/assets/87ad39b4-8ad1-40cf-8486-d75f9be52f08" />
+
+
+## Different individuals
+### Different individuals - line notation
+<img width="50%" alt="different1" src="https://github.com/user-attachments/assets/99926588-0fc6-4731-a251-e976bc5b10b0" />
+
+### Different individuals - node notation
+<img width="50%" alt="different2" src="https://github.com/user-attachments/assets/75562a2b-24c1-488c-af62-d74706d40b70" />
+
+### Different individuals - text notation
+<img width="50%" alt="different3" src="https://github.com/user-attachments/assets/2adee11c-b133-4196-9a0a-50aa7b174f17" />
+
 # Object Properties
 ## Object Property Association notation
 
@@ -116,8 +137,8 @@ In OWLGrEd notation, individuals are represented by purple nodes.
 # Annotations
 ## Annotation - node notation
 
-<img width="50%" alt="Annotation1" src="https://github.com/user-attachments/assets/5e32129a-d419-448a-9772-78eabb873580" />
+<img width="100%" alt="Annotation1" src="https://github.com/user-attachments/assets/5e32129a-d419-448a-9772-78eabb873580" />
 
 ## Annotation - text notation
-<img width="30%" alt="annotation2" src="https://github.com/user-attachments/assets/eece9627-b8a0-4842-97de-9d27eb926415" />
+<img width="70%" alt="annotation2" src="https://github.com/user-attachments/assets/eece9627-b8a0-4842-97de-9d27eb926415" />
 
