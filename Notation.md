@@ -48,16 +48,15 @@ In OWLGrEd notation, individuals are represented by purple nodes.
 
 ## Object Property Node notation
 
-<img width="50%" alt="objectPropterty2" src="https://github.com/user-attachments/assets/3befbd3e-2163-4172-9d86-77fdc1404be9" />
+<img width="50%" alt="AssociationNode" src="https://github.com/user-attachments/assets/f4cf70b5-bc94-4f57-9d4c-c884d7e92b06" />
 
 ## Object Property Assertion line notation
 
-<img width="50%" alt="objectPropertyAssertion" src="https://github.com/user-attachments/assets/b3283128-68bf-4eba-bda1-8371aa1c0e31" />
+<img width="50%" alt="objectPropertyAssertion" src="https://github.com/user-attachments/assets/ee45e8cb-eb81-46f1-884c-582d5337a7b6" />
 
 ## Object Property Assertion node notation
 
-<img width="50%" alt="AssociationNode" src="https://github.com/user-attachments/assets/f4cf70b5-bc94-4f57-9d4c-c884d7e92b06" />
-
+<img width="50%" alt="objectPropertyAssertionNode" src="https://github.com/user-attachments/assets/17c10bbc-cb67-4296-80cc-92986d0423f4" />
 
 # Data Properties
 ## Data Properties text notation
