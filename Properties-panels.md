@@ -21,7 +21,7 @@ In OWL terms, this corresponds to an AnnotationAssertion axiom whose annotation 
 
 Example:
 MandatoryCourse has the comment:
-`"Mandatory courses are taught by only professors"`
+- `"Mandatory courses are taught by only professors"`
 <img width="900" alt="ClassComment" src="https://github.com/user-attachments/assets/760dd5b4-b99d-49f3-9e74-465abf5729af" />
 
 This corresponds to: `AnnotationAssertion(rdfs:comment :MandatoryCourse "Mandatory courses are taught by only professors")`
@@ -35,7 +35,7 @@ This section contains class expressions that are equivalent to the selected clas
 
 Example:
 Professor is equivalent to:
-`Teacher and facultyLevel value Level_Professor`
+- `Teacher and facultyLevel value Level_Professor`
 <img width="900" alt="ClassEquivalent" src="https://github.com/user-attachments/assets/e4d2cbe3-2371-4229-8718-f96b594c44c7" />
 
 This means that a class member is a Professor exactly when it is a Teacher whose facultyLevel is Level_Professor.
@@ -47,7 +47,7 @@ This section contains superclass axioms of the selected class.
 
 Example:
 Student has superclass:
-`:Person`
+- `:Person`
 
 It also has superclass restrictions:
 
@@ -56,11 +56,9 @@ at least one takes value from Course
 
 So, in OWLGrEd, the SuperClasses section for Student would include:
 
-`Person`
-
-`enrolled exactly 1 AcademicProgram`
-
-`takes some Course`
+- `Person`
+- `enrolled exactly 1 AcademicProgram`
+- `takes some Course`
 
 ### DisjointClasses
 
@@ -68,8 +66,7 @@ This section contains classes that are disjoint with the selected class.
 <img width="900" alt="classDisjoint" src="https://github.com/user-attachments/assets/fb975c7f-203a-4fbe-9dd3-4c89e2106387" />
 
 Example:
-
-`MandatoryCourse is disjoint with OptionalCourse`
+- `MandatoryCourse is disjoint with OptionalCourse`
 
 This means that no individual can belong to both classes at the same time.
 
@@ -111,15 +108,13 @@ Each annotation corresponds to an AnnotationAssertion axiom whose subject is the
 
 Example:
 
-`annotation type: comment`
-
-`value: Mandatory courses are taught by only professors`
-
-`language: en`
+- `annotation type: comment`
+- `value: Mandatory courses are taught by only professors`
+- `language: en`
 
 This corresponds to an annotation assertion such as:
 
-`AnnotationAssertion(rdfs:comment :MandatoryCourse "Mandatory courses are taught by only professors"@en)`
+- `AnnotationAssertion(rdfs:comment :MandatoryCourse "Mandatory courses are taught by only professors"@en)`
 
 To create or edit an annotation, click the `+` button in the Annotation section. This opens the Annotation dialog.
 
@@ -132,3 +127,88 @@ The Annotation dialog contains the following fields:
 * AnnotationType - the annotation property used for the annotation
 * Value - the annotation value
 * Language - the language tag of the annotation value
+
+## Attributes Tab
+
+The **Attributes** tab is used to manage the attributes of the selected class.
+
+Attributes represent datatype properties that are shown inside the class box in the diagram. They describe data values of class individuals, such as names, codes, numbers, or other literal values.
+
+<img width="960" height="358" alt="classAttributes" src="https://github.com/user-attachments/assets/9085ff9d-ede0-4ce4-b02f-133b09057765" />
+
+For example, in the class `Course`, the following attributes are shown:
+
+- `courseCode : string`
+- `courseCredit : (integer[> 0])`
+- `courseName : string`
+
+The **`+`** button in the top-right corner is used to create a new attribute.
+
+## Attribute Dialog
+
+To create or edit an attribute, click the **Edit** button for an existing attribute or the **`+`** button in the **Attributes** tab. This opens the **Attributes** dialog.
+
+The dialog is used to define one attribute of the selected class.
+
+<img width="808" height="1178" alt="classAttributeDialog" src="https://github.com/user-attachments/assets/f6dbfa9b-a612-45a8-9389-0596e4ae6c66" />
+
+### Name
+
+The **Name** field contains the attribute name.
+
+Example:
+- `courseCredit`
+
+This is the name shown in the class box and in the attribute list.
+
+### Type
+
+The **Type** field specifies the datatype of the attribute.
+
+Examples:
+- `string`
+- `(integer[> 0])`
+
+The type may be:
+- a simple datatype, such as `string`,
+- or a restricted datatype expression, such as `(integer[> 0])`.
+
+### Multiplicity
+
+The **Multiplicity** field is used to specify the allowed number of values for the attribute.
+
+This field can be used when the attribute should have cardinality restrictions.
+
+### Annotations
+
+The **Annotations** section is used to add annotations for the attribute.
+
+Each annotation row contains:
+- **Annotation Type**
+- **Value**
+- **Language**
+- **Delete**
+
+The **Add** button inserts a new annotation row.
+
+### Is Functional
+
+The **Is Functional** checkbox specifies whether the attribute is functional.
+
+If selected, the attribute can have at most one value for each individual of the class.
+
+### Equivalent Properties
+
+The **Equivalent Properties** section is used to specify properties equivalent to this attribute.
+
+If two properties are equivalent, they have the same meaning.
+
+### Super Properties
+
+The **Super Properties** section is used to specify superproperties of the attribute.
+
+This means that the current attribute is a subproperty of another property.
+
+### Disjoint Properties
+
+The **Disjoint Properties** section is used to specify properties that are disjoint with this attribute.
