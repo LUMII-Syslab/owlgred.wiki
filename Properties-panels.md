@@ -1,4 +1,4 @@
-# Class Property Panel:
+# Class Properties Panel:
 ## Main Tab
 
 The Main tab of the Class property panel is used to edit the main information about a class and its basic OWL axioms.
