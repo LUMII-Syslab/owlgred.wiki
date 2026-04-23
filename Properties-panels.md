@@ -26,6 +26,8 @@ MandatoryCourse has the comment:
 
 This corresponds to: `AnnotationAssertion(rdfs:comment :MandatoryCourse "Mandatory courses are taught by only professors")`
 
+---
+
 **Each section below contains OWL axioms related to the selected class.**
 **A new entry can be added by pressing the `+` button.**
 
@@ -212,3 +214,100 @@ This means that the current attribute is a subproperty of another property.
 ### Disjoint Properties
 
 The **Disjoint Properties** section is used to specify properties that are disjoint with this attribute.
+
+# Association Properties Panel:
+
+The **Association** dialog is used to edit an association between two classes. In OWL, an association corresponds to an **object property** and connects individuals of one class to individuals of another class.
+
+In the diagram, one line represents both:
+- the **object property**, shown in one direction, and
+- its **inverse object property**, shown in the opposite direction.
+
+For example, the association between `Teacher` and `Course` may be shown as:
+- `teaches`
+- `isTaughtBy`
+
+The dialog contains two tabs:
+
+- **Role** – for the property in one direction
+- **InvRole** – for the inverse property in the opposite direction
+
+Both tabs have the same structure.
+
+<img width="398" height="886" alt="AssociationDialog" src="https://github.com/user-attachments/assets/24d53cb9-7abb-4e02-b3d0-273467f7b80f" />
+
+---
+
+## Role / InvRole tab
+
+Each of these tabs is used to define one direction of the association.
+
+### Name
+
+The **Name** field contains the property name.
+
+Example:
+- `teaches`
+
+In the inverse tab, the name could be:
+- `isTaughtBy`
+
+These names are shown on the association line in the diagram.
+
+### Multiplicity
+
+The **Multiplicity** field is used to specify the allowed number of related individuals for the property.
+
+This field can be used to express cardinality restrictions for the corresponding role.
+
+### EquivalentProperties
+
+The **EquivalentProperties** section is used to specify object properties that are equivalent to the selected property.
+
+If two object properties are equivalent, they express the same relationship.
+
+### SuperProperties
+
+The **SuperProperties** section is used to specify superproperties of the selected property.
+
+This means that the current property is a subproperty of another object property.
+
+### DisjointProperties
+
+The **DisjointProperties** section is used to specify object properties that are disjoint with the selected property.
+
+If two object properties are disjoint, the same pair of individuals cannot be related by both properties.
+
+### Property characteristics
+
+The following checkboxes are used to define standard OWL object property characteristics:
+
+- **Functional** - each subject can be related to at most one object through this property
+- **InverseFunctional** - each object can be related to at most one subject through this property
+- **Symmetric** - if `x` is related to `y`, then `y` is related to `x`
+- **Asymmetric** - if `x` is related to `y`, then `y` cannot be related to `x`
+- **Reflexive** - every individual is related to itself
+- **Irreflexive** - no individual is related to itself
+- **Transitive** - if `x` is related to `y` and `y` is related to `z`, then `x` is related to `z`
+
+### PropertyChains
+
+The **PropertyChains** section is used to define property chain axioms for the selected property.
+
+A property chain states that a sequence of object properties implies the selected property.
+
+The **PropertyChains** subdialog has the the following columns:
+* Property - the property used as part of the property chain
+* IsInverse - specifies whether the inverse of the property is used
+* Delete - removes the property from the key definition
+
+### Annotation
+
+The **Annotation** section is used to add annotations to the selected property.
+
+Annotations provide descriptive metadata such as comments, labels, or notes and do not affect logical reasoning.
+
+The **Annotation** subdialog has the same structure as the class annotation dialog:
+- **AnnotationType**
+- **Value**
+- **Language**
