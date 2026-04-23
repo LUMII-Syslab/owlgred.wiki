@@ -27,7 +27,7 @@ MandatoryCourse has the comment:
 This corresponds to: `AnnotationAssertion(rdfs:comment :MandatoryCourse "Mandatory courses are taught by only professors")`
 
 **Each section below contains OWL axioms related to the selected class.**
-**A new entry can be added by pressing the + button.**
+**A new entry can be added by pressing the `+` button.**
 
 ### EquivalentClasses
 
@@ -93,11 +93,11 @@ The Keys dialog contains a table where each row represents one property included
 
 It has the following columns:
 
-Property - the property used as part of the key
-IsInverse - specifies whether the inverse of the property is used
-Delete - removes the property from the key definition
+* Property - the property used as part of the key
+* IsInverse - specifies whether the inverse of the property is used
+* Delete - removes the property from the key definition
 
-The Add button inserts a new row, allowing another property to be included in the same key.
+The `Add` button inserts a new row, allowing another property to be included in the same key.
 
 The dialog therefore allows a key to consist of one or several properties.
 
@@ -111,17 +111,17 @@ Each annotation corresponds to an AnnotationAssertion axiom whose subject is the
 
 Example:
 
-annotation type: comment
+`annotation type: comment`
 
-value: Mandatory courses are taught by only professors
+`value: Mandatory courses are taught by only professors`
 
-language: en
+`language: en`
 
 This corresponds to an annotation assertion such as:
 
 `AnnotationAssertion(rdfs:comment :MandatoryCourse "Mandatory courses are taught by only professors"@en)`
 
-To create or edit an annotation, click the + button in the Annotation section. This opens the Annotation dialog.
+To create or edit an annotation, click the `+` button in the Annotation section. This opens the Annotation dialog.
 
 **Annotation dialog**
 
@@ -129,6 +129,6 @@ To create or edit an annotation, click the + button in the Annotation section. T
 
 The Annotation dialog contains the following fields:
 
-AnnotationType - the annotation property used for the annotation
-Value - the annotation value
-Language - the language tag of the annotation value
+* AnnotationType - the annotation property used for the annotation
+* Value - the annotation value
+* Language - the language tag of the annotation value
