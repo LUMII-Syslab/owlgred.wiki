@@ -3,7 +3,8 @@ An ontology is a set of precise descriptive statements about some part of the wo
 What is OWL 2 [OWL 2 Primer](http://www.w3.org/TR/owl2-primer/#CWhat_is_OWL_2.3F)
 
 ## Ontology Seed Diagram
-<img alt="Seed" src="https://github.com/user-attachments/assets/6a3a7841-34ca-42f9-a673-e1b278884a3e" />
+
+<img alt="Screenshot 2026-04-30 112625" src="https://github.com/user-attachments/assets/c982d4af-784c-43ad-8fd9-265321b95e3e" />
 
 ### New Diagram 
 On the "Diagrams" screen, click the "New Diagram" button and the "New Diagram" form will appear.
