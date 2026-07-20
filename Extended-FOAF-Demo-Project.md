@@ -8,7 +8,7 @@ The **Extended FOAF ontology** is based on the FOAF vocabulary and focuses on pe
 
 The example demonstrates separate individual nodes, compact individual lists inside class nodes, dedicated individual list nodes with selected property values, and four classifier modes.
 
-<img width="1727" height="1128" alt="FOAF_full" src="https://github.com/user-attachments/assets/416020b1-8f2b-44b2-ab68-d88dbb3cf5a5" />
+<img alt="FOAF_full" src="https://github.com/user-attachments/assets/416020b1-8f2b-44b2-ab68-d88dbb3cf5a5" />
 
 
 ## Extended FOAF OWLGrEd Project
