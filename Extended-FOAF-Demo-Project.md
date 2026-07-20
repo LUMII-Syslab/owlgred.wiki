@@ -17,7 +17,7 @@ The **Extended FOAF demo project** for the OWLGrEd editor is available for downl
 The project contains the graphical OWL ontology used in the demo.
 
 **Project file:**  
-[FOAFExtensionProject.json](YOUR_PROJECT_FILE_URL)
+[FOAF_Extended_Project.json](https://github.com/LUMII-Syslab/owlgred/blob/development/doc/FOAF_extended_Demo_Project/FOAF_Extended_Project.json)
 
 ### How to Open the Project in OWLGrEd
 
