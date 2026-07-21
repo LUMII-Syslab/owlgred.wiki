@@ -84,16 +84,28 @@ The `ProfileStatus` classifier is represented as an OWL class, while its values 
 **OWL Functional Syntax**
 
 ```text
+Declaration(Class(foaf:PersonalProfileDocument))
 Declaration(Class(:ProfileStatus))
+
 Declaration(NamedIndividual(:Active))
 Declaration(NamedIndividual(:Inactive))
 Declaration(NamedIndividual(:Archived))
 
+Declaration(ObjectProperty(:profileStatus))
+
+ClassAssertion(:ProfileStatus :Active)
+ClassAssertion(:ProfileStatus :Inactive)
+ClassAssertion(:ProfileStatus :Archived)
+
+DifferentIndividuals(:Active :Inactive :Archived)
+
+EquivalentClasses(
+  :ProfileStatus
+  ObjectOneOf(:Active :Inactive :Archived)
+)
+
 ObjectPropertyDomain(:profileStatus foaf:PersonalProfileDocument)
 ObjectPropertyRange(:profileStatus :ProfileStatus)
-EquivalentClasses(:ProfileStatus
-  ObjectOneOf(:Active :Inactive :Archived))
-DifferentIndividuals(:Active :Inactive :Archived)
 ```
 
 ### SKOS vocabulary classifier - InterestTopic
