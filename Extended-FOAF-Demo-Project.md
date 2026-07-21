@@ -116,15 +116,46 @@ The `InterestTopic` classifier is represented as a `skos:ConceptScheme`, while i
 **OWL Functional Syntax**
 
 ```text
+Declaration(Class(skos:Concept))
+Declaration(Class(skos:ConceptScheme))
+Declaration(Class(foaf:Agent))
+
+Declaration(NamedIndividual(:InterestTopic))
+Declaration(NamedIndividual(:SemanticWeb))
+Declaration(NamedIndividual(:ArtificialIntelligence))
+Declaration(NamedIndividual(:Databases))
+
+Declaration(ObjectProperty(skos:inScheme))
+Declaration(ObjectProperty(foaf:topic_interest))
+Declaration(DataProperty(skos:notation))
+
 ClassAssertion(skos:ConceptScheme :InterestTopic)
+
 ClassAssertion(skos:Concept :SemanticWeb)
+ClassAssertion(skos:Concept :ArtificialIntelligence)
+ClassAssertion(skos:Concept :Databases)
+
 ObjectPropertyAssertion(skos:inScheme :SemanticWeb :InterestTopic)
+ObjectPropertyAssertion(skos:inScheme :ArtificialIntelligence :InterestTopic)
+ObjectPropertyAssertion(skos:inScheme :Databases :InterestTopic)
+
+DataPropertyAssertion(skos:notation :SemanticWeb "SW")
+DataPropertyAssertion(skos:notation :ArtificialIntelligence "AI")
+DataPropertyAssertion(skos:notation :Databases "DB")
+
+ObjectPropertyDomain(foaf:topic_interest foaf:Agent)
 ObjectPropertyRange(foaf:topic_interest skos:Concept)
 
-SubClassOf(foaf:Agent
-  ObjectAllValuesFrom(foaf:topic_interest
-    ObjectIntersectionOf(skos:Concept
-      ObjectHasValue(skos:inScheme :InterestTopic))))
+SubClassOf(
+  foaf:Agent
+  ObjectAllValuesFrom(
+    foaf:topic_interest
+    ObjectIntersectionOf(
+      skos:Concept
+      ObjectHasValue(skos:inScheme :InterestTopic)
+    )
+  )
+)
 ```
 
 ### Classifier vocabulary - CommunityRole
@@ -134,30 +165,75 @@ The `CommunityRole` classifier combines the OWL individual classifier and SKOS v
 **OWL Functional Syntax**
 
 ```text
+Declaration(Class(skos:Concept))
+Declaration(Class(skos:ConceptScheme))
+Declaration(Class(foaf:Person))
 Declaration(Class(:CommunityRole))
+
+Declaration(AnnotationProperty(skos:notation))
+
+Declaration(ObjectProperty(skos:inScheme))
+Declaration(ObjectProperty(:communityRole))
+
 Declaration(NamedIndividual(:CommunityRoleConceptScheme))
 Declaration(NamedIndividual(:Member))
 Declaration(NamedIndividual(:Moderator))
 Declaration(NamedIndividual(:Administrator))
 
-ClassAssertion(skos:ConceptScheme :CommunityRoleConceptScheme)
+ClassAssertion(
+  skos:ConceptScheme
+  :CommunityRoleConceptScheme
+)
 
 ClassAssertion(:CommunityRole :Member)
 ClassAssertion(skos:Concept :Member)
-ObjectPropertyAssertion(skos:inScheme
-  :Member :CommunityRoleConceptScheme)
+ObjectPropertyAssertion(
+  skos:inScheme
+  :Member
+  :CommunityRoleConceptScheme
+)
+AnnotationAssertion(skos:notation :Member "MEM")
 
 ClassAssertion(:CommunityRole :Moderator)
 ClassAssertion(skos:Concept :Moderator)
-ObjectPropertyAssertion(skos:inScheme
-  :Moderator :CommunityRoleConceptScheme)
+ObjectPropertyAssertion(
+  skos:inScheme
+  :Moderator
+  :CommunityRoleConceptScheme
+)
+AnnotationAssertion(skos:notation :Moderator "MOD")
 
 ClassAssertion(:CommunityRole :Administrator)
 ClassAssertion(skos:Concept :Administrator)
-ObjectPropertyAssertion(skos:inScheme
-  :Administrator :CommunityRoleConceptScheme)
+ObjectPropertyAssertion(
+  skos:inScheme
+  :Administrator
+  :CommunityRoleConceptScheme
+)
+AnnotationAssertion(skos:notation :Administrator "ADM")
 
-EquivalentClasses(:CommunityRole
-  ObjectOneOf(:Member :Moderator :Administrator))
-DifferentIndividuals(:Member :Moderator :Administrator)
-ObjectPropertyRange(:communityRole :CommunityRole)
+DifferentIndividuals(
+  :Member
+  :Moderator
+  :Administrator
+)
+
+ObjectPropertyDomain(
+  :communityRole
+  foaf:Person
+)
+
+ObjectPropertyRange(
+  :communityRole
+  :CommunityRole
+)
+
+EquivalentClasses(
+  :CommunityRole
+  ObjectOneOf(
+    :Member
+    :Moderator
+    :Administrator
+  )
+)
+```
