@@ -63,9 +63,17 @@ The `Gender` classifier represents a controlled set of literal values and is con
 **OWL Functional Syntax**
 
 ```text
-Declaration(Datatype(:Gender))
-DatatypeDefinition(:Gender DataOneOf("Male" "Female"))
-DataPropertyRange(foaf:gender :Gender)
+Declaration( Class( :Person ) )
+Declaration( DataProperty( :gender ) )
+Declaration( Datatype( :Gender ) )
+
+DataPropertyDomain( :gender :Person )
+DataPropertyRange( :gender :Gender )
+
+DatatypeDefinition(
+  :Gender
+  DataOneOf( "Male" "Female" )
+) 
 ```
 
 ### OWL individual classifier - ProfileStatus
