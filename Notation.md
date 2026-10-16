@@ -145,7 +145,7 @@ Each individual is shown by its identifier and can also have a label taken from 
 
 The optional `OneOf` marker indicates that the class consists exactly of the listed individuals.
 
-<img width="50%" alt="InstanceListClass" src="https://github.com/user-attachments/assets/5dc029a2-21f5-4903-87f4-0cd871e13c3f" />
+<img width="40%" alt="InstanceListClass" src="https://github.com/user-attachments/assets/5dc029a2-21f5-4903-87f4-0cd871e13c3f" />
 
 ### Dedicated individual list node
 
@@ -157,7 +157,7 @@ The optional `OneOf` marker can also be used here.
 
 For both types of lists, the number of displayed individuals can be limited. Individuals not shown in the diagram remain in the ontology and are available for editing and export.
 
-<img width="50%" alt="InstanceList" src="https://github.com/user-attachments/assets/81a49202-f4c8-4551-b6c7-fa77431a4faa" />
+<img alt="InstanceList" src="https://github.com/user-attachments/assets/81a49202-f4c8-4551-b6c7-fa77431a4faa" />
 
 # Object Properties
 Object properties describe relations between individuals of classes.
@@ -228,3 +228,33 @@ This notation represents an annotation using a separate node.
 This notation represents an annotation in text form.
 
 <img width="70%" alt="annotation2" src="https://github.com/user-attachments/assets/eece9627-b8a0-4842-97de-9d27eb926415" />
+
+## Classifiers
+
+<img alt="classif" src="https://github.com/user-attachments/assets/553c67f5-f765-40d3-a0d0-cd5c4ca4f909" />
+
+Classifiers are used to represent controlled sets of values, such as gender, status, topic or role. OWLGrEd uses a common graphical element for different types of classifiers.
+
+The classifier type determines how its values are represented in OWL or SKOS.
+
+### Datatype classifier
+
+A datatype classifier contains a fixed set of literal values, such as `Male` and `Female`. It is represented in OWL as a datatype enumeration (`DataOneOf`).
+
+### OWL individual classifier
+
+An OWL individual classifier contains a fixed set of named individuals, such as `Active`, `Inactive` and `Archived`.
+
+The classifier is represented as an OWL class defined by these distinct individuals (`ObjectOneOf`).
+
+### SKOS vocabulary classifier
+
+A SKOS vocabulary classifier represents a set of concepts, such as `SemanticWeb`, `ArtificialIntelligence` and `Databases`.
+
+The classifier is represented as a `skos:ConceptScheme`, with its values represented as `skos:Concept` instances linked to the scheme.
+
+### Classifier vocabulary
+
+A classifier vocabulary combines OWL individual and SKOS vocabulary representations.
+
+For example, `CommunityRole` can contain the values `Member`, `Moderator` and `Administrator`. These values can be used as OWL individuals and also represented as SKOS concepts.
