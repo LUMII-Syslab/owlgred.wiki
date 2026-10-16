@@ -137,6 +137,28 @@ This notation represents different individuals in text form.
 
 <img width="50%" alt="different3" src="https://github.com/user-attachments/assets/2adee11c-b133-4196-9a0a-50aa7b174f17" />
 
+### Individual list inside a class node
+
+Individuals can be displayed as a compact list inside a class node instead of using a separate node for each individual.
+
+Each individual is shown by its identifier and can also have a label taken from a selected property, for example, `Bob (P001)`. Other property values remain available for editing but are not shown in the diagram.
+
+The optional `OneOf` marker indicates that the class consists exactly of the listed individuals.
+
+<img width="50%" alt="InstanceListClass" src="https://github.com/user-attachments/assets/5dc029a2-21f5-4903-87f4-0cd871e13c3f" />
+
+### Dedicated individual list node
+
+Individuals can also be displayed in a separate list node. This node contains individuals of a particular class and can show selected property values in a table-like format.
+
+For example, a list of organizations can show their identifiers together with `organizationCode` and `memberCount` values.
+
+The optional `OneOf` marker can also be used here.
+
+For both types of lists, the number of displayed individuals can be limited. Individuals not shown in the diagram remain in the ontology and are available for editing and export.
+
+<img width="50%" alt="InstanceList" src="https://github.com/user-attachments/assets/81a49202-f4c8-4551-b6c7-fa77431a4faa" />
+
 # Object Properties
 Object properties describe relations between individuals of classes.
 
