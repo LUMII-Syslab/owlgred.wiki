@@ -159,6 +159,18 @@ For both types of lists, the number of displayed individuals can be limited. Ind
 
 <img alt="InstanceList" src="https://github.com/user-attachments/assets/81a49202-f4c8-4551-b6c7-fa77431a4faa" />
 
+
+### Managing individuals
+
+The **Manage Individual list** dialog allows users to add, edit and remove individuals from the list.
+
+<img alt="InstanceListForm" src="https://github.com/user-attachments/assets/44df5151-578a-44eb-b2c8-6204773a3c39" />
+
+- **Only these declared individuals belong to the class (owl:oneOf)** – when selected, the class is defined as containing exactly the listed individuals.
+- **Visible individual count in the element node** – sets the maximum number of individuals displayed in the diagram. Other individuals remain in the ontology.
+- **Individual table** – contains an **IRI** column and a column for each data and object property specified for the class. Individual IRIs and property values can be edited directly in the table.
+
+
 # Object Properties
 Object properties describe relations between individuals of classes.
 
